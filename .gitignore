@@ -1,0 +1,7 @@
+﻿ga_sessions.pkl
+ga_hits.pkl
+ga_sessions.csv
+ga_hits.csv
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

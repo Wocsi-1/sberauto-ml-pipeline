@@ -1,7 +1,13 @@
-﻿ga_sessions.pkl
+﻿# данные
+*.csv
+ga_sessions.pkl
 ga_hits.pkl
-ga_sessions.csv
-ga_hits.csv
+
+# кэш python
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+
+# окружение
+venv/
+.venv/

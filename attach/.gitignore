@@ -1,0 +1,15 @@
+﻿# данные
+*.csv
+ga_sessions.pkl
+ga_hits.pkl
+
+# кэш python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# окружение
+venv/
+.venv/
+data/models/
+car_subscription_model.pkl

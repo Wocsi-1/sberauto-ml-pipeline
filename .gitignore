@@ -11,3 +11,5 @@ __pycache__/
 # окружение
 venv/
 .venv/
+data/models/
+car_subscription_model.pkl
